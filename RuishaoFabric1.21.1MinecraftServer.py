@@ -4,7 +4,7 @@ import urllib.request
 import os
 import sys
 
-JAVA = r"F:\Program Files\Java\Java21\bin\java.exe"
+JAVA = r"java"
 URL = "https://file-ovo.mslmc.cn/mirrors/fabric/1.21.1/0.20.1/1.1.1/server/jar"
 JAR = "fabric-server-mc.1.21.1-loader.0.20.1-launcher.1.1.1.jar"
 BASE = os.path.dirname(os.path.abspath(__file__))
